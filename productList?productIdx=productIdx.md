@@ -37,7 +37,7 @@
     ]
 }
 ```
->manner: 매너온도
->upAgain: 마지막 끌올 시간
->detail: 상세설명
->isNegoAble: 가격제시가능여부 0:제시불가 1: 제시가능 
+>manner: 매너온도 \n
+>upAgain: 마지막 끌올 시간\n
+>detail: 상세설명\n
+>isNegoAble: 가격제시가능여부 0:제시불가 1: 제시가능 \n
