@@ -4,8 +4,9 @@
 
 | 메소드 | 경로         | 짧은 설명                      |
 | ------ | ------------ | ------------------------------ |
-| GET    | /productList?productIdx=productIdx | 상품 상세 정보를 가져옵니다. |
+| GET    | /product?productIdx=productIdx | 상품 상세 정보를 가져옵니다. |
 
+## 요청 URL : http://localhost:3000/product?productIdx=1
 ## 응답 바디
 
 ### 성공
@@ -24,15 +25,15 @@
             "likeNum": 1,
             "commentNum": 0,
             "viewCnt": 102,
-            "upAgain": "2020-12-05T08:12:10.000Z",
+            "upAgain": "2020-12-05 05:12:10",
             "isNegoAble": 0,
             "user_idx": 1,
-            "createdAt": "2020-12-06T05:20:10.000Z",
+            "createdAt": "2020-12-06 02:12:10",
             "productName": "아이폰 11 pro",
             "manner": 39,
             "local": "성수동 3가",
             "nickName": "apple",
-            "img": ""
+            "user_img": ""
         }
     ]
 }
