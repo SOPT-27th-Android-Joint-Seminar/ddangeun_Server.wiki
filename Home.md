@@ -5,5 +5,5 @@
 
 | 기능| 뷰| URL  | Method | 담당자 |
 | ----- | ---- | ---- | ---- |-----|
-| 홈 뷰 조회|홈 뷰|/productList|GET| 🤪윤가영🤪|
+| 홈 뷰 조회|홈 뷰|[/productList](https://github.com/SOPT-27th-Android-Joint-Seminar/ddangeun_Server/wiki/productList)|GET| 🤪윤가영🤪|
 | 상세페이지 조회|상세 뷰| /productList?productIdx=productIdx|GET|🧐김현기🧐|
