@@ -1,5 +1,5 @@
 ## 🥕Welcome to the ddangeun_Server wiki!🥕
-### BaseURL:
+### BaseURL: http://3.35.243.187:3000
 
 ### 스탬프 와 뱃지
 
