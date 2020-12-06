@@ -4,7 +4,7 @@
 
 | 메소드 | 경로         | 짧은 설명                      |
 | ------ | ------------ | ------------------------------ |
-| GET    | /product image?productIdx=productIdx | 상품 상세 이미지 정보를 가져옵니다. |
+| GET    | /product/image?productIdx=productIdx | 상품 상세 이미지 정보를 가져옵니다. |
 
 ## 요청 URL(로컬) : http://localhost:3000/product/image?productIdx=1
 ## 응답 바디
