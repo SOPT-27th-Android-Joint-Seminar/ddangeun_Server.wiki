@@ -6,7 +6,7 @@
 | ------ | ------------ | ------------------------------ |
 | GET    | /product?productIdx=productIdx | 상품 상세 정보를 가져옵니다. |
 
-## 요청 URL : http://localhost:3000/product?productIdx=1
+## 요청 URL(로컬) : http://localhost:3000/product?productIdx=1
 ## 응답 바디
 
 ### 성공
